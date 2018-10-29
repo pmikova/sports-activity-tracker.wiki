@@ -11,3 +11,4 @@ The above diagram shows the relations between classes. The User class stores inf
 ## Use case diagram
 ![use case diagram](https://imgur.com/gtIbli2.jpg)
 
+The user once registered and logged into the system manages and displays their activities and their personal data. Nevertheless, there is also a need for an administrator to maintain the list of the activity types and their calorie values, as well as deleting user accounts which no longer should be used.
